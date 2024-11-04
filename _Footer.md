@@ -1,0 +1,1 @@
+[License](https://github.com/JT-JTN/SlammedTracker/blob/master/LICENSE.txt)
